@@ -83,9 +83,9 @@ export interface Configuration {
 export const configurations: { [key: string]: Configuration } = {
   acceptance: {
     branchName: 'acceptance',
-    yiviVersionNumber: 'v1.5.0',
-    yiviVersionChecksum: 'a462815d0ee0b98da7a195def46396713949362adf5af91db320ceb220a2c459',
-    alpineLinuxVersion: '3.24.3',
+    yiviVersionNumber: 'v1.7.0',
+    yiviVersionChecksum: '1daf7843563116a58c797cf285bf58a2cd1f15c751ca51a9e47df5cad4713042',
+    alpineLinuxVersion: '3.24.4',
     codeStarConnectionArn: Statics.codeStarConnectionArn,
     deployFromEnvironment: Statics.deploymentEnvironment,
     deployToEnvironment: Statics.acceptanceEnvironment,
@@ -99,9 +99,9 @@ export const configurations: { [key: string]: Configuration } = {
   },
   main: {
     branchName: 'main',
-    yiviVersionNumber: 'v1.5.0',
-    yiviVersionChecksum: 'a462815d0ee0b98da7a195def46396713949362adf5af91db320ceb220a2c459',
-    alpineLinuxVersion: '3.24.3',
+    yiviVersionNumber: 'v1.7.0',
+    yiviVersionChecksum: '1daf7843563116a58c797cf285bf58a2cd1f15c751ca51a9e47df5cad4713042',
+    alpineLinuxVersion: '3.24.4',
     codeStarConnectionArn: Statics.codeStarConnectionArn,
     deployFromEnvironment: Statics.deploymentEnvironment,
     deployToEnvironment: Statics.productionEnvironment,
