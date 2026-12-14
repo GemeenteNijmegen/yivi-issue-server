@@ -100,7 +100,7 @@ export const configurations: { [key: string]: Configuration } = {
   main: {
     branchName: 'main',
     yiviVersionNumber: 'v1.7.0',
-    yiviVersionChecksum: '1d656194d741b5515685487866734532dc3d5aaa28de53f325e27a8f6dd2bd27',
+    yiviVersionChecksum: '1daf7843563116a58c797cf285bf58a2cd1f15c751ca51a9e47df5cad4713042',
     alpineLinuxVersion: '3.24.4',
     codeStarConnectionArn: Statics.codeStarConnectionArn,
     deployFromEnvironment: Statics.deploymentEnvironment,
